@@ -1,0 +1,577 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade With Deepu | Trading Education</title>
+    <meta name="description" content="Learn Smart Money Concepts, ICT, price action and risk management with Trade With Deepu.">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    </head>
+
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">
+        TRADE<span>WITH</span> DEEPU<span class="gold">.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="{% url 'trading_journal' %}">Trading Journal</a>
+        <a href="#trading">Live Charts</a>
+        <a href="#markets">Philosophy</a>
+        <a href="#risk-calculator">Risk Calculator</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#education" class="nav-button">Start Learning ↗</a>
+</header>
+
+<main>
+
+ 
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <!-- Animated Video Background -->
+    <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata">
+        <source src="{% static 'videos/trading-bg.mp4' %}" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="hero-bg-overlay"></div>
+
+    <div class="hero-content">
+        <div class="eyebrow">
+            <span class="live-dot"></span>
+            TRADING EDUCATION & MARKET KNOWLEDGE
+        </div>
+
+        <h1>
+            UNDERSTAND<br>
+            THE MARKET.<br>
+            <span>TRADE WITH</span><br>
+            CONFIDENCE.
+        </h1>
+
+        <p class="hero-description">
+            Discover trading through market structure, smart money
+            concepts, price action and disciplined risk management.
+            Learn, practice and improve every day.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#education" class="primary-button">
+                Explore Learning ↗
+            </a>
+            <a href="#about" class="outline-button">
+                Discover My Approach
+            </a>
+        </div>
+
+        <div class="hero-note">
+            <span>01</span> LEARN THE PROCESS. RESPECT THE RISK.
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="visual-top">
+            <span>MARKET INSIGHTS</span>
+            <span class="market-status">EDUCATIONAL</span>
+        </div>
+
+        <div class="chart-heading">
+            <div>
+                <p>PRICE ACTION</p>
+                <h2>READ THE MARKET</h2>
+            </div>
+            <span class="chart-icon">↗</span>
+        </div>
+
+        <div class="chart">
+            <svg viewBox="0 0 450 190" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#d9ad5c" stop-opacity=".35"/>
+                        <stop offset="100%" stop-color="#d9ad5c" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+                <path d="M0 150 L45 125 L80 140 L125 90 L165 110 L210 65 L250 95 L295 45 L330 75 L375 25 L450 10 L450 190 L0 190 Z"
+                      fill="url(#chartGradient)"/>
+                <path d="M0 150 L45 125 L80 140 L125 90 L165 110 L210 65 L250 95 L295 45 L330 75 L375 25 L450 10"
+                      fill="none" stroke="#d9ad5c" stroke-width="3"/>
+            </svg>
+        </div>
+
+        <div class="chart-bottom">
+            <div>
+                <span>FOCUS</span>
+                <strong>MARKET STRUCTURE</strong>
+            </div>
+            <div>
+                <span>PRIORITY</span>
+                <strong>RISK MANAGEMENT</strong>
+            </div>
+        </div>
+
+        <p class="visual-disclaimer">Illustrative graphic · Not live market data</p>
+    </div>
+
+</section>
+
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights">
+        <div class="highlight-item">
+            <span>01</span>
+            <h3>MARKET STRUCTURE</h3>
+        </div>
+        <div class="highlight-item">
+            <span>02</span>
+            <h3>SMART MONEY CONCEPTS</h3>
+        </div>
+        <div class="highlight-item">
+            <span>03</span>
+            <h3>RISK MANAGEMENT</h3>
+        </div>
+        <div class="highlight-item">
+            <span>04</span>
+            <h3>TRADING DISCIPLINE</h3>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+        <div class="section-label">01 / ABOUT TRADE WITH DEEPU</div>
+
+        <div class="about-content">
+            <h2>
+                THE MARKET REWARDS<br>
+                <span>KNOWLEDGE & DISCIPLINE.</span>
+            </h2>
+
+            <div class="about-text">
+                <p>
+                    Trade With Deepu is a trading education platform
+                    focused on helping learners understand financial
+                    markets through structured learning and analysis.
+                </p>
+
+                <p>
+                    Understand price action, manage risk and develop
+                    discipline before chasing results.
+                </p>
+
+                <a href="#education" class="text-link">
+                    Explore Our Learning Approach ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education section-padding" id="education">
+        <div class="section-label">02 / KNOWLEDGE CENTER</div>
+
+        <div class="section-heading">
+            <div>
+                <h2>BUILD YOUR<br><span>TRADING KNOWLEDGE.</span></h2>
+            </div>
+            <p>
+                Learn the concepts that help you understand
+                how financial markets move.
+            </p>
+        </div>
+
+        <div class="education-grid">
+
+            <article class="education-card">
+                <span class="card-number">01</span>
+                <div class="card-symbol">⌁</div>
+                <h3>Market Structure</h3>
+                <p>Understand trends, market shifts, highs, lows and price action.</p>
+                <a href="#trading">Explore Topic ↗</a>
+            </article>
+
+            <article class="education-card featured-card">
+                <span class="card-number">02</span>
+                <div class="card-symbol">◈</div>
+                <h3>Smart Money Concepts</h3>
+                <p>Explore liquidity, order blocks, fair value gaps and market behaviour.</p>
+                <a href="#trading">Explore Topic ↗</a>
+            </article>
+
+            <article class="education-card">
+                <span class="card-number">03</span>
+                <div class="card-symbol">◎</div>
+                <h3>Risk Management</h3>
+                <p>Learn position sizing, risk control and responsible trading habits.</p>
+                <a href="#trading">Explore Topic ↗</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- LIVE TRADINGVIEW CHART -->
+    <section class="trading-section section-padding" id="trading">
+
+        <div class="section-label">03 / LIVE MARKET ANALYSIS</div>
+
+        <div class="section-heading">
+            <div>
+                <h2>EXPLORE THE <span>MARKETS.</span></h2>
+            </div>
+            <p>
+                Analyse price action, explore different timeframes
+                and understand market movements.
+            </p>
+        </div>
+
+        <div class="trading-chart-box">
+
+            <div class="trading-chart-header">
+                <div>
+                    <span class="chart-label">LIVE MARKET CHART</span>
+                    <h3>GBP / USD</h3>
+                </div>
+
+                <span class="chart-live">POWERED BY TRADINGVIEW</span>
+            </div>
+
+            <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+
+                <script
+                    type="text/javascript"
+                    src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js"
+                    async>
+                {
+                    "autosize": true,
+                    "symbol": "FX:GBPUSD",
+                    "interval": "60",
+                    "timezone": "Asia/Kolkata",
+                    "theme": "dark",
+                    "style": "1",
+                    "locale": "en",
+                    "allow_symbol_change": true,
+                    "calendar": false,
+                    "support_host": "https://www.tradingview.com"
+                }
+                </script>
+            </div>
+
+            <p class="chart-disclaimer">
+                Market data availability and delays depend on the provider.
+                This chart is for educational purposes only.
+            </p>
+
+        </div>
+    </section>
+
+
+<!-- MARKET ANALYSIS -->
+<section class="analysis-section section-padding" id="analysis">
+
+    <div class="section-label">04 / LATEST MARKET ANALYSIS</div>
+
+    <div class="section-heading">
+        <div>
+            <h2>MARKET <span>INSIGHTS.</span></h2>
+        </div>
+        <p>
+            Explore trading concepts and market analysis
+            published by Trade With Deepu.
+        </p>
+    </div>
+
+    <div class="analysis-grid">
+
+        {% for setup in setups %}
+
+        <a href="{% url 'analysis_detail' setup.pk %}" class="analysis-card-link">
+
+            <article class="analysis-card">
+
+                {% if setup.image %}
+                <img src="{{ setup.image.url }}" alt="{{ setup.title }}">
+                {% else %}
+                <div class="analysis-placeholder">
+                    {{ setup.symbol }}
+                </div>
+                {% endif %}
+
+                <div class="analysis-content">
+
+                    <span class="analysis-time">
+                        {{ setup.created_at|date:"d M Y" }}
+                    </span>
+
+                    <h3>{{ setup.title }}</h3>
+
+                    <div class="analysis-meta">
+                        <span>{{ setup.symbol }}</span>
+                        <span>{{ setup.timeframe }}</span>
+                    </div>
+
+                    <p>{{ setup.analysis|truncatewords:25 }}</p>
+
+                    <span class="analysis-read-more">
+                        Read Full Analysis →
+                    </span>
+
+                </div>
+
+            </article>
+
+        </a>
+
+        {% empty %}
+
+        <div class="empty-analysis">
+            <h3>No Market Analysis Yet</h3>
+            <p>New trading analysis will appear here soon.</p>
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+{% if testimonials %}
+<!-- TESTIMONIALS -->
+<section class="testimonials section-padding" id="testimonials">
+    <div class="section-label">05 / STUDENT FEEDBACK</div>
+    <h2>WHAT LEARNERS <span>SAY.</span></h2>
+    <p class="testimonials-intro">
+        Feedback from learners on their trading education journey.
+    </p>
+
+    <div class="testimonials-grid">
+        {% for testimonial in testimonials %}
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-review">
+                "{{ testimonial.review }}"
+            </p>
+            <div class="testimonial-user">
+                <div class="testimonial-avatar">
+                    {{ testimonial.name|first|upper }}
+                </div>
+                <div>
+                    <h3>{{ testimonial.name }}</h3>
+                    <span>{{ testimonial.role }}</span>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+<!-- RISK CALCULATOR -->
+<section class="risk-calculator section-padding" id="risk-calculator">
+
+    <div class="section-label">06 / RISK MANAGEMENT TOOL</div>
+
+    <h2>TRADING RISK <span>CALCULATOR.</span></h2>
+
+    <p class="risk-intro">
+        Calculate your potential trade risk and manage your trading capital responsibly.
+    </p>
+
+    <div class="risk-calculator-box">
+
+        <div class="risk-input-group">
+            <label for="account-balance">Account Balance ($)</label>
+            <input type="number" id="account-balance"
+                   placeholder="Example: 1000" min="0.01" step="any">
+        </div>
+
+        <div class="risk-input-group">
+            <label for="risk-percentage">Risk Percentage (%)</label>
+            <input type="number" id="risk-percentage"
+                   placeholder="Example: 1" min="0.01" max="100" step="any">
+        </div>
+
+        <div class="risk-input-group">
+            <label for="stop-loss">Stop Loss (Pips)</label>
+            <input type="number" id="stop-loss"
+                   placeholder="Example: 20" min="0.01" step="any">
+        </div>
+
+        <button type="button" id="calculate-risk">
+            Calculate Risk ↗
+        </button>
+
+        <div class="risk-result" id="risk-result" aria-live="polite">
+            <p>Your calculation will appear here.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- PHILOSOPHY -->
+    <section class="markets section-padding" id="markets">
+        <div class="section-label">04 / OUR PHILOSOPHY</div>
+
+        <h2>THINK CLEAR.<br><span>TRADE SMART.</span></h2>
+
+        <p>
+            Successful learning starts with patience,
+            preparation and understanding risk.
+        </p>
+
+        <div class="philosophy-grid">
+            <div>
+                <span>01</span>
+                <h3>Analyze</h3>
+                <p>Study the market before making decisions.</p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <h3>Plan</h3>
+                <p>Build a structured approach with defined risk.</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <h3>Improve</h3>
+                <p>Review your learning and keep developing.</p>
+            </div>
+        </div>
+    </section>
+
+   
+<!-- CONTACT -->
+<section class="contact contact-form-section section-padding" id="contact">
+
+    <div class="section-label">05 / CONNECT WITH US</div>
+
+    <div class="contact-form-layout">
+
+        <div class="contact-info">
+            <h2>LET'S <span>CONNECT.</span></h2>
+
+            <p>
+                Have a question about trading education or market analysis?
+                Send us a message. We'd love to hear from you.
+            </p>
+
+            <div class="contact-info-item">
+                <span>01</span>
+                <div>
+                    <h3>LEARN</h3>
+                    <p>Keep learning and improving every day.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-item">
+                <span>02</span>
+                <div>
+                    <h3>CONNECT</h3>
+                    <p>Share your questions and feedback with us.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-box">
+
+            {% if request.GET.contact == "success" %}
+                <div class="contact-success">
+                    Your message has been sent successfully!
+                </div>
+            {% endif %}
+
+            <form method="POST" action="{% url 'contact' %}">
+                {% csrf_token %}
+
+                <div class="contact-input-group">
+                    <label for="contact-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="contact-name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="contact-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="contact-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="contact-subject">Subject</label>
+                    <input
+                        type="text"
+                        id="contact-subject"
+                        name="subject"
+                        placeholder="Enter message subject"
+                        maxlength="200"
+                        required
+                    >
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea
+                        id="contact-message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-button">
+                    Send Message ↗
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#home" class="logo">
+        TRADE<span>WITH</span> DEEPU<span class="gold">.</span>
+    </a>
+
+    <p>Education first. Discipline always.</p>
+
+    <p class="risk-note">
+        Trading involves financial risk. Educational content on this
+        website is not financial advice or a guarantee of returns.
+    </p>
+
+    <div class="footer-bottom">
+        <span>© 2026 Trade With Deepu. All Rights Reserved.</span>
+        <a href="#home">Back to top ↑</a>
+    </div>
+</footer>
+
+<script src="{% static 'js/script.js' %}?v=2" defer></script>
+
+</body>
+</html>

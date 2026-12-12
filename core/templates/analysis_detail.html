@@ -1,0 +1,51 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ setup.title }} | Trade With Deepu</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<section class="analysis-detail-page">
+
+    <div class="analysis-detail-container">
+
+        <div class="analysis-detail-label">
+            TRADE WITH DEEPU / MARKET ANALYSIS
+        </div>
+
+        <h1>{{ setup.title }}</h1>
+
+        <div class="analysis-detail-meta">
+            <span>{{ setup.symbol }}</span>
+            <span>{{ setup.timeframe }}</span>
+            <span>{{ setup.created_at|date:"d M Y" }}</span>
+        </div>
+
+        {% if setup.image %}
+            <img class="analysis-detail-image"
+                 src="{{ setup.image.url }}"
+                 alt="{{ setup.title }}">
+        {% endif %}
+
+        <div class="analysis-detail-text">
+            {{ setup.analysis|linebreaks }}
+        </div>
+
+        <a class="analysis-back-link" href="{% url 'home' %}#analysis">
+            ← Back to Market Analysis
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+</html>
