@@ -344,36 +344,64 @@
     </div>
 
 </section>
-{% if testimonials %}
+
 <!-- TESTIMONIALS -->
 <section class="testimonials section-padding" id="testimonials">
+
     <div class="section-label">05 / STUDENT FEEDBACK</div>
+
     <h2>WHAT LEARNERS <span>SAY.</span></h2>
+
     <p class="testimonials-intro">
         Feedback from learners on their trading education journey.
     </p>
 
     <div class="testimonials-grid">
+
         {% for testimonial in testimonials %}
+
         <div class="testimonial-card">
             <div class="testimonial-stars">★★★★★</div>
+
             <p class="testimonial-review">
                 "{{ testimonial.review }}"
             </p>
+
             <div class="testimonial-user">
                 <div class="testimonial-avatar">
                     {{ testimonial.name|first|upper }}
                 </div>
+
                 <div>
                     <h3>{{ testimonial.name }}</h3>
                     <span>{{ testimonial.role }}</span>
                 </div>
             </div>
         </div>
+
+        {% empty %}
+
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p class="testimonial-review">
+                Student feedback will be displayed here soon.
+            </p>
+
+            <div class="testimonial-user">
+                <div class="testimonial-avatar">T</div>
+                <div>
+                    <h3>Trade With Deepu</h3>
+                    <span>Trading Education</span>
+                </div>
+            </div>
+        </div>
+
         {% endfor %}
+
     </div>
 </section>
-{% endif %}
+
 <!-- RISK CALCULATOR -->
 <section class="risk-calculator section-padding" id="risk-calculator">
 
